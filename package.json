@@ -1,0 +1,10 @@
+{
+  "name": "folder-organiser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Placeholder service for Folder Organiser",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
