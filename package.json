@@ -1,10 +1,12 @@
 {
   "name": "folder-organiser",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "Placeholder service for Folder Organiser",
-  "main": "src/index.js",
+  "description": "Self-hosted multi-drive file explorer powered by OpenList with AI organization support",
   "scripts": {
-    "start": "node src/index.js"
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "start": "node server/dist/index.js"
   }
 }
